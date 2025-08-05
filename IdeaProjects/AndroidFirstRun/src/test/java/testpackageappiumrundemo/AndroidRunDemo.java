@@ -16,7 +16,7 @@ public class AndroidRunDemo {
         Objec_android.setAutomationName(AutomationName.ANDROID_UIAUTOMATOR2);
         Objec_android.setUdid("emulator-5554");
         Objec_android.setApp(System.getProperty("user.dir") + "/src/test/resources/sampleapp/Android.SauceLabs.Mobile.Sample.app.2.7.1.apk");
-        Objec_android.setUiautomator2ServerLaunchTimeout(Duration.ofSeconds(20000)); // 20 seconds
+        Objec_android.setUiautomator2ServerLaunchTimeout(Duration.ofSeconds(20)); // 20 seconds
         AndroidDriver driver=new AndroidDriver(new URL("http://127.0.0.1:4723"), Objec_android);
         Thread.sleep(30000); // Wait for 30 seconds to observe the app launch
         driver.quit(); // Close the app and end the session
